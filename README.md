@@ -44,7 +44,7 @@ We formally prove `OMA.S_mo_143065.main` (`OMA.solution`) in Lean 4, demonstrati
 python3 scripts/01_verify_artifact.py lean/mo-143065.lean lean/OMAStatements/S_mo_143065.lean reports/verification_report.json
 
 
-# 3. Recompile paper/main.pdf from LaTeX source (requires tectonic)
+# 2. Recompile paper/main.pdf from LaTeX source (requires tectonic)
 python3 scripts/04_build_paper.py paper/main.tex
 ```
 
